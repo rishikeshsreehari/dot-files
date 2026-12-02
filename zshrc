@@ -275,7 +275,5 @@ ccc() {
 }
 # <<< ccm function end <<<
 
-# OpenClaw Hetzner Aliases
-alias claw-charlie="ssh -N -L 18789:127.0.0.1:18789 claw"
-alias moxie="ssh claw -t \"docker run -it --rm -v /root/.hermes-moxie:/opt/data nousresearch/hermes-agent chat\""
-alias moxie="ssh claw -t \"docker exec -it hermes-moxie hermes chat\""
+#Hetzner Hermes Alias
+alias paperclip="lsof -ti:3100 | xargs kill -9 2>/dev/null; ssh -f -N -L 3100:localhost:3000 root@91.99.211.30 -i ~/.ssh/id_ed25519 && sleep 2 && open http://localhost:3100"

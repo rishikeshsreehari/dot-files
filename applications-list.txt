@@ -1,42 +1,69 @@
 AdGuard Mini.app
+Amphetamine.app
 Antigravity.app
 AnyDesk.app
-balenaEtcher.app
 Bruno.app
+ChatGPT.app
 Claude.app
+CodexBar.app
+CrystalFetch.app
+Discord.app
 Docker.app
+Firefox.app
+Flow.app
+FluidVoice.app
 Folders.app
-Ghostty.app
 GIPHY CAPTURE.app
+Ghostty.app
+Gnucash.app
 Google Chrome.app
 Google Docs.app
 Google Drive.app
 Google Sheets.app
 Google Slides.app
+Grok Bot.app
+Hermes.app
 Hotspot Shield.app
-iTerm.app
 Ledger Wallet.app
 Local.app
-logioptionsplus.app
+LocalPorts.app
+Maccy.app
+Manager.app
+Menu Bar Calendar.app
 Microsoft Defender Shim.app
 Microsoft Excel.app
 Microsoft OneNote.app
 Microsoft Outlook.app
 Microsoft PowerPoint.app
 Microsoft Word.app
-muCommander.app
 Obsidian.app
 Ollama.app
 OneDrive.app
+Paseo.app
+Paste Plain Text.app
 PrettyJSON for Safari.app
+Recordly.app
 Rectangle.app
 ResponsivelyApp.app
+SD Card Formatter.app
 Safari.app
 Save to Reader.app
-SD Card Formatter.app
 SiteSucker.app
 StackStats.app
+Steam.app
+Tailscale.app
+TextMate.app
+Thaw.app
+The Unarchiver.app
 TomatoBar.app
+Trimmy.app
+UTM.app
+VPN India.app
 Vimlike.app
 Visual Studio Code.app
-Zoho Mail - Desktop.app
+WhatThePort.app
+balenaEtcher.app
+iTerm.app
+logioptionsplus.app
+monero-wallet-gui.app
+muCommander.app

@@ -6,4 +6,4 @@ httpx==0.28.1
 idna==3.11
 ndiff==7.96
 pillow==12.1.1
-wheel==0.45.1
+wheel==0.47.0
